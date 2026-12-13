@@ -15,7 +15,7 @@ const today=new Date().toISOString().split('T')[0];
 const urls=[...Object.entries(cfg.routes).filter(([,m])=>!m.n).map(([r])=>'<loc>'+SITE+r+'</loc>'),...blogs.map(b=>'<loc>'+SITE+'/blog/'+b.slug+'</loc>')];
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url>'+u+'<lastmod>'+today+'</lastmod></url>').join('\n')+'\n</urlset>';
 fs.writeFileSync(path.join(dist,'sitemap.xml'),xml);fs.writeFileSync('public/sitemap.xml',xml);
-const red=['https://www.papergenius.in/*  https://papergenius.in/:splat  301!','/sitemap.xml  /sitemap.xml  200','/robots.txt  /robots.txt  200',...Object.keys(cfg.routes).filter(r=>r!=='/').map(r=>r+'  '+r+'/index.html  200'),...blogs.map(b=>'/blog/'+b.slug+'  /blog/'+b.slug+'/index.html  200'),'/*  /index.html  200'].join('\n');
+const red=['/sitemap.xml  /sitemap.xml  200','/robots.txt  /robots.txt  200',...Object.keys(cfg.routes).filter(r=>r!=='/').map(r=>r+'  '+r+'/index.html  200'),...blogs.map(b=>'/blog/'+b.slug+'  /blog/'+b.slug+'/index.html  200'),'/*  /index.html  200'].join('\n');
 fs.writeFileSync(path.join(dist,'_redirects'),red);fs.writeFileSync('public/_redirects',red);
 console.log('Generated PaperGenius SEO for '+urls.length+' URLs!');
 
