@@ -11,3 +11,4 @@ public/papers/**
 
 # Local Netlify folder
 .netlify
+.netlify/  
