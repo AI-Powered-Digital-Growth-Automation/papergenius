@@ -1,0 +1,106 @@
+{
+  "site": "https://papergenius.in",
+  "routes": {
+    "/": {
+      "t": "PaperGenius | CBSE Board Exam OS & AI Question Paper Generator 2026",
+      "d": "India #1 CBSE Board Exam OS. Instant AI question paper generator with Set A/B/C shuffling, 5-year board PYQ bundles (2022-2026), and AI step-marking evaluator.",
+      "f": [
+        "src/pages/landing/LandingPage.jsx",
+        "src/components/landing/CbseInsights.jsx",
+        "src/components/landing/SubjectCatalog.jsx"
+      ]
+    },
+    "/class-10": {
+      "t": "CBSE Class 10 Board Exam Prep, PYQs (2022-2026) & AI Evaluator | PaperGenius",
+      "d": "Complete CBSE Class 10 Board Exam toolkit: 5-year solved Maths, Science, SST, English & Hindi PYQ bundles and AI step-marking evaluator.",
+      "f": [
+        "src/pages/student/Class10Page.jsx",
+        "src/components/class10/Class10FreeFeatures.jsx",
+        "src/components/class10/Class10PremiumFeatures.jsx",
+        "src/components/class10/Class10FaqSection.jsx"
+      ]
+    },
+    "/class-12": {
+      "t": "CBSE Class 12 Board Exam Prep, Physics Derivations & PYQs | PaperGenius",
+      "d": "CBSE Class 12 Science, Commerce & Humanities 5-year board question papers (2022-2026), 28 Physics derivations, and AI evaluator.",
+      "f": [
+        "src/pages/student/Class12Page.jsx",
+        "src/components/class12/Class12FreeFeatures.jsx",
+        "src/components/class12/Class12PremiumFeatures.jsx",
+        "src/components/class12/Class12FaqSection.jsx"
+      ]
+    },
+    "/teacher/portal": {
+      "t": "CBSE Coaching & Teacher Question Paper Generator (Set A/B/C) | PaperGenius",
+      "d": "Generate print-ready CBSE aligned test papers in 60 seconds with Set A/B/C shuffling, OMR studio, and institute branding.",
+      "f": [
+        "src/pages/teacher/TeacherPage.jsx",
+        "src/components/coaching/CoachingFreeFeatures.jsx",
+        "src/components/coaching/CoachingPremiumFeatures.jsx",
+        "src/components/coaching/CoachingFaqSection.jsx"
+      ]
+    },
+    "/pricing": {
+      "t": "PaperGenius Pricing | Student PYQ Bundles & Coaching Plans",
+      "d": "Affordable CBSE Class 10 & Class 12 student bundles and unlimited coaching institute test paper generator plans.",
+      "f": [
+        "src/pages/pricing/PricingPage.jsx",
+        "src/components/pricing/StudentPricingGrid.jsx",
+        "src/components/pricing/CoachingPricingGrid.jsx"
+      ]
+    },
+    "/pyq-vault": {
+      "t": "CBSE Previous Year Question Papers Vault (2022-2026) PDF | PaperGenius",
+      "d": "Download authentic CBSE Class 10 and Class 12 official board question papers and marking schemes from 2022 to 2026.",
+      "f": [
+        "src/pages/pyq/PyqVaultPage.jsx"
+      ]
+    },
+    "/predictor": {
+      "t": "CBSE Board Percentage Predictor & Target Marks Calculator 2026 | PaperGenius",
+      "d": "Calculate your expected CBSE Class 10 or Class 12 board exam percentage and subject-wise target score instantly.",
+      "f": [
+        "src/pages/student/PercentagePredictorPage.jsx"
+      ]
+    },
+    "/blog": {
+      "t": "CBSE Board Exam Guides, Step-Marking & Coaching Playbooks | PaperGenius Blog",
+      "d": "Guides on CBSE step-marking schemes, Class 12 Physics derivations, and anti-cheating test paper shuffling.",
+      "f": [
+        "src/pages/blog/BlogListPage.jsx"
+      ]
+    },
+    "/terms": {
+      "t": "Terms of Service | PaperGenius",
+      "d": "Terms and conditions for using PaperGenius.",
+      "n": true,
+      "f": [
+        "src/pages/legal/TermsPage.jsx"
+      ]
+    },
+    "/privacy-policy": {
+      "t": "Privacy Policy | PaperGenius",
+      "d": "Privacy policy for PaperGenius.",
+      "n": true,
+      "f": [
+        "src/pages/legal/PrivacyPolicyPage.jsx"
+      ]
+    },
+    "/refund-policy": {
+      "t": "Refund Policy | PaperGenius",
+      "d": "Official refund policy for PaperGenius.",
+      "n": true,
+      "f": [
+        "src/pages/legal/RefundPage.jsx"
+      ]
+    },
+    "/disclaimer": {
+      "t": "Academic Disclaimer | PaperGenius",
+      "d": "Academic disclaimer for PaperGenius.",
+      "n": true,
+      "f": [
+        "src/pages/legal/DisclaimerPage.jsx"
+      ]
+    }
+  }
+}
